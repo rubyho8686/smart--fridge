@@ -1,0 +1,6 @@
+{
+  "name": "冷凍智慧冰箱",
+  "description": "專為手機打造的冷凍智慧冰箱管理應用，支援18分區日系溫暖黏土3D萌寵動物按鈕、計數顯示、相機拍照記錄、食材複選標籤、效期燈號追蹤、記帳與家族即時同步。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
